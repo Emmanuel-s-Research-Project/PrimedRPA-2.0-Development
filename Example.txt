@@ -1,0 +1,3 @@
+>HG313634.1 Human immunodeficiency virus 1 partial Env gene for envelope glycoprotein, 3rd hypervariable loop (V3) region, isolate 2009/0871_B
+TGTACAAGRCCCAACAATAATACAAGAAAAGGTATACATATAGGACCAGGGAGCACATGGTATGCAACAG
+GAGCAATARTAGGAGATATAAGACAAGCACATTGT

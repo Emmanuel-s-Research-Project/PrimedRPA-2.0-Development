@@ -1,0 +1,9 @@
+name: primedrpa
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pandas
+  - blast
+  - samtools
