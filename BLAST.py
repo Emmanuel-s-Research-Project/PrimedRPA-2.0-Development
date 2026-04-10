@@ -1,4 +1,5 @@
 import os
+from datetime import datetime
 import sys
 import re
 import subprocess
@@ -22,6 +23,10 @@ def FastaToDict(InputFile):
 			# If Uracil Present, Substitute for T (I.e. stick with 4 DNA bases)
 			fastadict[active_sequence_name] += re.sub('U','T',sequence.upper())
 	return fastadict
+
+def make_safe_file_label(label):
+	return re.sub(r'[^A-Za-z0-9._-]+', '_', str(label).strip()).strip('._-')
+
 
 # Function to obtain complement of sequence
 def getComplement(seq,
@@ -201,8 +206,13 @@ def BlastnBackgroundCheck(seq,AllParameter):
 	RIS = str(random.randint(0,1000000))
 
 
-	#Create temp fasta file 
-	file_id = seq[:10] 
+	#Create temp fasta file
+	db_name = os.path.basename(AllParameter.BlastnDBName)
+	file_id = "{}_{}_{}".format(
+		make_safe_file_label(AllParameter.PrimerName),
+		make_safe_file_label(db_name),
+		make_safe_file_label(AllParameter.BackgroundSearchSensitivity)
+	)
 	os.makedirs(AllParameter.PrimerBlastnOutput, exist_ok=True)
 	input_filename = os.path.join(
 		AllParameter.PrimerBlastnOutput,
@@ -382,11 +392,12 @@ class AllParameter:
         self.BlastnPath = 'blastn'
         self.SamtoolsPath = 'samtools'
 
-        # BLAST database (path + name prefix, no extension)
-        self.BlastnDBName = os.path.join(script_dir, 'LentivirusDB')
+		# BLAST database (path + name prefix, no extension)
+        self.BlastnDBName = os.path.join(script_dir, 'flic_F2_DB')
+        self.PrimerName = 'flic_F2'
 
         # Background FASTA file (used by samtools faidx)
-        self.BackgroundCheck = os.path.join(script_dir, 'LentivirusDB.txt')
+        self.BackgroundCheck = os.path.join(script_dir, 'flic_F2_Background.txt')
 
         # Output directory for BLAST files
         self.PrimerBlastnOutput = os.path.join(script_dir, 'Downloads')
@@ -394,16 +405,22 @@ class AllParameter:
         os.makedirs(self.PrimerBlastnOutput, exist_ok=True)
 
         # Sensitivity: 'Advanced', 'Fast', or 'Standard' (default)
-        self.BackgroundSearchSensitivity = 'Standard'
+        self.BackgroundSearchSensitivity = 'Fast'
 
         # BLAST E-value threshold
         self.Evalue = '10'
         
 params = AllParameter()
         
-Fasta = FastaToDict('Example.txt')
-complement = getComplement(list(Fasta.values())[0])
-SSCheck = SSIdentification(list(Fasta.values())[0], complement, True)
+Fasta = FastaToDict('flic_F2.txt')
+params.PrimerName = Path('flic_F2.txt').stem
+query_sequence = list(Fasta.values())[0]
+complement = getComplement(query_sequence)
+SSCheck = SSIdentification(query_sequence, complement, True)
 print(SSCheck)
-BLAST = BlastnBackgroundCheck(list(Fasta.values())[0], params)
+start = datetime.now()
+print("Starting BLASTn Background Check at: {}".format(start.strftime("%Y-%m-%d %H:%M:%S")))
+BLAST = BlastnBackgroundCheck(query_sequence, params)
 print(BLAST)
+end = datetime.now()
+print("Process completed at: {}".format(end.strftime("%Y-%m-%d %H:%M:%S")))
