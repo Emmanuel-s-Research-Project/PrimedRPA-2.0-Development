@@ -1,0 +1,76 @@
+Background_SeqID,Percentage Identity,qStart,qEnd,BackSeq_Start,BackSeq_End,Evalue,Number Of Gaps,Strand,Cross Reactivity Score,Advanced Cross Reactivity Percentage,Advanced Cross Reactivity Percentage String,Cross Reactivity Hard Fail,Cross Reactivity Hard Fail String
+NZ_AURX01000045.1,69.697,1,33,54995,54963,5.8,0,minus,69.697,69.6969696969697,"ACGTCGCTTGGACTGCCGAGCAATGCCACCGTC                                
+|||||--|||-|||||-||----|||-|||-||--------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000019.1,75.862,1,29,32202,32230,0.64,0,plus,66.66660606060604,69.6969696969697,"ACGTAAGTCGAACTACTTGTCGTTGCGACATTT                                
+||||--||-|||||-||--|-||||||||--|---------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000045.1,72.414,4,32,13552,13580,5.8,0,plus,63.636545454545455,66.66666666666666,"ATTTCGGCTGAAGTGCTGGTGGTTGGGGCTATA                                
+|--||-|-||||-|||||-|-||||-|-|-||---------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000079.1,93.75,7,22,13437,13422,1.9,0,minus,45.45454545454545,66.66666666666666,"ACTTTAGTTGAACTGCTAATTGCGAAGAGGGTC                                
+||-|--|||||||||||-||||----||---||--------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000016.1,76.923,7,32,36096,36071,1.9,0,minus,60.606,63.63636363636363,"AATGGAGTCGAATTTGGGCTTGTTGCGACCATG                                
+|-----||-|||-|---|-|||||||||||||---------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000020.1,74.074,5,31,10219,10245,5.8,0,plus,60.605999999999995,63.63636363636363,"GCCACCATTGAAGTGGTAGTGGTTGCCACCACA                                
+-|--||-|||||-||-|--|-|||||-||||----------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000018.1,80.952,13,33,98325,98345,5.8,0,plus,51.514909090909086,63.63636363636363,"GAGTAGTATGGTCTCCCGATTGATGCGACTATC                                
+--||----||--||-|-|||||-||||||-|||--------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000010.1,78.261,4,26,231885,231907,5.8,0,plus,54.545545454545454,63.63636363636363,"GCTTCCGTAGGACTGCTGTTAGATGCCATAAGA                                
+-|-|||||-|-|||||||-|-|-|||-|--|----------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000010.1,88.235,9,25,117943,117959,5.8,0,plus,45.45439393939394,60.60606060606061,"ATTTGGCCTGAAGTGCGGATTGTTGGTGCCAGA                                
+|--|----||||-|||-||||||||---|||----------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000111.1,84.211,1,19,5311,5329,5.8,0,plus,48.485121212121214,60.60606060606061,"ACGTCTGTTGAAATACTGACCAGCTCGGTTACC                                
+|||||-||||||-|-||||------||---|-|--------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000002.1,93.333,16,30,57523,57509,5.8,0,minus,42.424090909090914,60.60606060606061,"ACCGCCATGCGATGACTGATTGCTGCGACCGCT                                
+||--||-|---|---|||||||-|||||||-----------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000023.1,78.261,2,24,17026,17004,5.8,0,minus,54.545545454545454,60.60606060606061,"TCGTCCGTTTAACTCCTATTTTTTTTGGGGGTG                                
+-||||||||-||||-||--||-||--|----|---------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000085.1,76.0,6,30,4125,4149,5.8,0,plus,57.57575757575758,60.60606060606061,"GCAGTCGTTCGACTTCTGTAAGTTGCGACCGCA                                
+-|---||||--|||-|||---|||||||||-----------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000039.1,74.074,5,31,532,558,5.8,0,plus,60.605999999999995,60.60606060606061,"TGCGCCGTCCAACTGCGGTATATGGCGACCAAG                                
+----||||--||||||-|--|-|-|||||||----------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000016.1,78.261,9,31,69962,69940,5.8,0,minus,54.545545454545454,57.57575757575758,"TGCACTAATGCACTGCCGCTTGTCGCGAGCAGA                                
+----|---||-|||||-|-||||-||||-||----------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000112.1,80.952,9,29,15430,15450,5.8,0,plus,51.514909090909086,57.57575757575758,"GGTGCCACTGTAATGCTGATAGTTGCCACGTCG                                
+----||--||-|-|||||||-|||||-||------------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000001.1,78.261,6,28,54637,54615,5.8,0,minus,54.545545454545454,57.57575757575758,"TACGGCGTTGTACTGGTTAATGTAGCGATAGAC                                
+-----|||||-||||-|-|-|||-||||----|--------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000004.1,80.952,9,29,18819,18799,5.8,0,minus,51.514909090909086,57.57575757575758,"GTCAAAGGTGTACTGCTGGTAGTTGCTACTAGT                                
+------|-||-|||||||-|-|||||-||-|----------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000063.1,85.0,14,33,3988,4007,1.9,0,plus,51.515151515151516,54.54545454545454,"CGTCAATGCGTCATGGTGATTGTTGCGCGCATC                                
+---------|---||-|||||||||||--||||--------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000007.1,84.211,6,24,86016,85998,5.8,0,minus,48.485121212121214,54.54545454545454,"TGTGTCGTTGTACTGCTAATTTTTAGGGTCTGA                                
+-----|||||-||||||-|||-||--|--|-----------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000018.1,84.211,8,26,76138,76156,5.8,0,plus,48.485121212121214,54.54545454545454,"TAACGGCTTGACCTGCTGCTTCTTGCACTGCTC                                
+-------||||-||||||-||-||||-----||--------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000049.1,88.235,17,33,122819,122835,5.8,0,plus,45.45439393939394,54.54545454545454,"AAATACAACTTTGCCGTGTTTGTTGCGGCCATC                                
+|--|-|----------||-||||||||-|||||--------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000058.1,100.0,6,19,25999,26012,1.9,0,plus,42.42424242424242,54.54545454545454,"ACTGACGTTGAACTGCTGAAACAATACATGTTG                                
+||---||||||||||||||--------|---|---------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000018.1,84.211,14,32,86979,86997,5.8,0,plus,48.485121212121214,51.515151515151516,"TTTATGGACACCTTGCTAGTTGTTCCGACCATA                                
+------|------||||--|||||-|||||||---------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_AURX01000029.1,93.75,6,21,5422,5407,1.9,0,minus,45.45454545454545,48.484848484848484,"CCTCACGTTGTACTGCTGATTTGCATTTGGCAT                                
+-|---|||||-||||||||||--------------------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,

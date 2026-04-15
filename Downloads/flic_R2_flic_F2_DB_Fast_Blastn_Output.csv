@@ -1,0 +1,16 @@
+Background_SeqID,Percentage Identity,qStart,qEnd,BackSeq_Start,BackSeq_End,Evalue,Number Of Gaps,Strand,Cross Reactivity Score,Advanced Cross Reactivity Percentage,Advanced Cross Reactivity Percentage String,Cross Reactivity Hard Fail,Cross Reactivity Hard Fail String
+CP015117.1,100.0,5,18,934238,934251,0.94,0,plus,45.16129032258064,64.51612903225806,"AACCGCCTCGATGACCTCTTGCCGCGCCGCC                              
+||--||||||||||||||-------||--||------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+CP015117.1,100.0,15,27,6164543,6164555,3.7,0,plus,41.935483870967744,64.51612903225806,"GACAACCATGAGAGCCTCACCAACAGCTTGC                              
+-|---||--||---|||||||||||||-|-|------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_VKPK01000010.1,100.0,11,24,206644,206657,0.94,0,plus,45.16129032258064,58.06451612903226,"TCTCTTAATAATGACCTCACCAACGACGGCG                              
+--|-------||||||||||||||--||-|-------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+CP015117.1,100.0,13,25,2308472,2308460,3.7,0,minus,41.935483870967744,54.83870967741935,"CACACCGGACGCGACCTCACCAACAACTCTC                              
+-|---|------|||||||||||||-|---|------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+CP015117.1,100.0,9,21,4617555,4617567,3.7,0,plus,41.935483870967744,48.38709677419355,"CTACTAGCCGATGACCTCACCGAAGGGCAAG                              
+--------|||||||||||||-|--|-----------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,

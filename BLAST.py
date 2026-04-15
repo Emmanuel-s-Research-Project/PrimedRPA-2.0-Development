@@ -28,6 +28,14 @@ def make_safe_file_label(label):
 	return re.sub(r'[^A-Za-z0-9._-]+', '_', str(label).strip()).strip('._-')
 
 
+def get_db_output_dir(base_output_dir, db_prefix):
+	db_name = os.path.basename(str(db_prefix).rstrip(os.sep))
+	db_dir = os.path.dirname(str(db_prefix))
+	if db_dir and os.path.abspath(db_dir) != os.path.abspath(base_output_dir):
+		return db_dir
+	return os.path.join(base_output_dir, make_safe_file_label(db_name))
+
+
 # Function to obtain complement of sequence
 def getComplement(seq,
 				 reverse=False,
@@ -213,13 +221,14 @@ def BlastnBackgroundCheck(seq,AllParameter):
 		make_safe_file_label(db_name),
 		make_safe_file_label(AllParameter.BackgroundSearchSensitivity)
 	)
-	os.makedirs(AllParameter.PrimerBlastnOutput, exist_ok=True)
+	db_output_dir = get_db_output_dir(AllParameter.PrimerBlastnOutput, AllParameter.BlastnDBName)
+	os.makedirs(db_output_dir, exist_ok=True)
 	input_filename = os.path.join(
-		AllParameter.PrimerBlastnOutput,
+		db_output_dir,
 		"{}_{}_Blastn_Input.fa".format(file_id, RIS)
 	)
 	output_filename = os.path.join(
-		AllParameter.PrimerBlastnOutput,
+		db_output_dir,
 		"{}_{}_Blastn_Output.csv".format(file_id, RIS)
 	)
     
@@ -235,6 +244,10 @@ def BlastnBackgroundCheck(seq,AllParameter):
 	elif AllParameter.BackgroundSearchSensitivity == 'Fast':
 		Penalty = '-3'
 		WordSize = '7'
+
+	elif AllParameter.BackgroundSearchSensitivity == 'Very Advanced':
+		Penalty = '-1'
+		WordSize = '3'
 
 
 
@@ -260,14 +273,22 @@ def BlastnBackgroundCheck(seq,AllParameter):
 	)
 	print(blastncommandrun)
 
+	# Hard fail on BLAST execution problems (missing DB, bad args, etc.)
+	if blastn_run.returncode != 0:
+		raise RuntimeError(
+			"BLASTn failed (exit code {}):\n{}\nCommand: {}".format(
+				blastn_run.returncode,
+				blastn_run.stderr.strip(),
+				blastncommandrun
+			)
+		)
+
 	# Try to read dataframe (may be empty if no alignments found)
 	try:
 
 		ShorterBackground = False
 
 		if not os.path.exists(output_filename):
-			if blastn_run.returncode != 0:
-				print("BLASTn failed and did not produce output:\n{}".format(blastn_run.stderr.strip()))
 			raise FileNotFoundError(output_filename)
 		blastnoutdf = pd.read_csv(output_filename, header=None)
 		blastnoutdf.columns=['Background_SeqID','Percentage Identity','qStart','qEnd','BackSeq_Start','BackSeq_End','Evalue','Number Of Gaps','Strand']
@@ -326,10 +347,27 @@ def BlastnBackgroundCheck(seq,AllParameter):
 																			   RIS)
 
 			# Run Samtools Command
-			subprocess.call([SamToolsCommand],shell=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+			samtools_run = subprocess.run(
+				SamToolsCommand,
+				shell=True,
+				stdout=subprocess.DEVNULL,
+				stderr=subprocess.PIPE,
+				text=True
+			)
+			if samtools_run.returncode != 0:
+				print("samtools faidx failed:\n{}".format(samtools_run.stderr.strip()))
+				continue
 
 			# Obtain Sequence
-			fastadict = FastaToDict('Adv_{}_{}_{}.fa'.format(seq,CleanRefID,RIS))
+			adv_fasta = 'Adv_{}_{}_{}.fa'.format(seq,CleanRefID,RIS)
+			if not os.path.exists(adv_fasta):
+				print("Expected samtools output was not created: {}".format(adv_fasta))
+				continue
+			fastadict = FastaToDict(adv_fasta)
+			if not fastadict:
+				print("samtools output fasta was empty: {}".format(adv_fasta))
+				os.remove(adv_fasta)
+				continue
 
 			# Extract Sequence & Complement
 			ExtraSeq = list(fastadict.values())[0]
@@ -349,19 +387,19 @@ def BlastnBackgroundCheck(seq,AllParameter):
 
 
 			# Remove Advance Samtools Generated String
-			os.remove('Adv_{}_{}_{}.fa'.format(seq,CleanRefID,RIS))
+			os.remove(adv_fasta)
 
 
 		# Save Clean Blast Output
 		blastnoutdf = blastnoutdf.sort_values(by=['Advanced Cross Reactivity Percentage'],ascending=False)
 		blastnoutdf.to_csv(
-			os.path.join(AllParameter.PrimerBlastnOutput, '{}_Blastn_Output.csv'.format(file_id)),
+			os.path.join(db_output_dir, '{}_Blastn_Output.csv'.format(file_id)),
 			index=None
 		)
 		IndexOfInterest = blastnoutdf.index.tolist()[0]
 
 		MaximumPercentageMatch = blastnoutdf.loc[IndexOfInterest,'Advanced Cross Reactivity Percentage']
-		MaxHomologyBackgroundSeq = blastnoutdf.iloc[IndexOfInterest,0]
+		MaxHomologyBackgroundSeq = blastnoutdf.loc[IndexOfInterest,'Background_SeqID']
 
 
 		if True in blastnoutdf['Cross Reactivity Hard Fail'].unique():
@@ -369,8 +407,9 @@ def BlastnBackgroundCheck(seq,AllParameter):
 
 
 	# If dataframe empty e.g. no alignments at all
-	except (pd.errors.EmptyDataError, FileNotFoundError):
+	except pd.errors.EmptyDataError:
 		MaximumPercentageMatch = 0
+		MaxHomologyBackgroundSeq = ''
 
 	if MaximumPercentageMatch > MaxBackgroundScoreBindingScore:
 		MaxBackgroundScoreBindingScore = MaximumPercentageMatch
@@ -393,11 +432,11 @@ class AllParameter:
         self.SamtoolsPath = 'samtools'
 
 		# BLAST database (path + name prefix, no extension)
-        self.BlastnDBName = os.path.join(script_dir, 'flic_F2_DB')
-        self.PrimerName = 'flic_F2'
+        self.BlastnDBName = os.path.join(script_dir, 'Databases', 'UL27_DB')
+        self.PrimerName = 'UL27_FORWARD'
 
         # Background FASTA file (used by samtools faidx)
-        self.BackgroundCheck = os.path.join(script_dir, 'flic_F2_Background.txt')
+        self.BackgroundCheck = os.path.join(script_dir, 'UL27_background.txt')
 
         # Output directory for BLAST files
         self.PrimerBlastnOutput = os.path.join(script_dir, 'Downloads')
@@ -405,15 +444,15 @@ class AllParameter:
         os.makedirs(self.PrimerBlastnOutput, exist_ok=True)
 
         # Sensitivity: 'Advanced', 'Fast', or 'Standard' (default)
-        self.BackgroundSearchSensitivity = 'Fast'
+        self.BackgroundSearchSensitivity = 'Advanced'
 
         # BLAST E-value threshold
         self.Evalue = '10'
         
 params = AllParameter()
         
-Fasta = FastaToDict('flic_F2.txt')
-params.PrimerName = Path('flic_F2.txt').stem
+Fasta = FastaToDict('UL27_FORWARD.txt')
+params.PrimerName = Path('UL27_FORWARD.txt').stem
 query_sequence = list(Fasta.values())[0]
 complement = getComplement(query_sequence)
 SSCheck = SSIdentification(query_sequence, complement, True)

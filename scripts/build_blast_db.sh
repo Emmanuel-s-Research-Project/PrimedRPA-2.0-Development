@@ -46,6 +46,16 @@ if [[ "${DB_PREFIX}" != /* ]]; then
   DB_PREFIX="${PROJECT_ROOT}/${DB_PREFIX}"
 fi
 
+DB_DIR="$(dirname "${DB_PREFIX}")"
+DB_NAME="$(basename "${DB_PREFIX}")"
+
+if [[ "${DB_DIR}" == "${PROJECT_ROOT}" ]]; then
+  DB_DIR="${PROJECT_ROOT}/${DB_NAME}"
+  DB_PREFIX="${DB_DIR}/${DB_NAME}"
+fi
+
+mkdir -p "${DB_DIR}"
+
 if [[ -z "${DB_TITLE}" ]]; then
   DB_TITLE="$(basename "${DB_PREFIX}")"
 fi
