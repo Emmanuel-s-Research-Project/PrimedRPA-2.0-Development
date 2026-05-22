@@ -1,3 +1,19 @@
+# System and Environment Directories
 .conda/
 .local/
 .cache/
+pkgs/
+
+# R Specific
+.Rhistory
+.RData
+.Ruserdata
+R/x86_64-pc-linux-gnu-library/
+
+# Jupyter Specific
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# OS Specific
+.DS_Store
+Thumbs.db
