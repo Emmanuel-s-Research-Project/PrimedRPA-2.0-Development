@@ -1,0 +1,115 @@
+Background_SeqID,Percentage Identity,qStart,qEnd,BackSeq_Start,BackSeq_End,Evalue,Number Of Gaps,Strand,Cross Reactivity Score,Advanced Cross Reactivity Percentage,Advanced Cross Reactivity Percentage String,Cross Reactivity Hard Fail,Cross Reactivity Hard Fail String
+NZ_KN046818.1,84.615,5,30,3395657,3395632,0.061,0,minus,70.96741935483871,74.19354838709677,"CTTCGCCTCGATGCGCTCACCGACCGCGTCG                              
+--|-|||||||||--||||||-||-|||||-------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_VKPK01000005.1,81.481,4,30,60384,60358,0.18,0,minus,70.96732258064516,74.19354838709677,"GACTGCCACGATTACGTCAGCAACATCGTCT                              
+-|-||||-||||-||-|||-|||||-||||-------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+CP015117.1,82.609,9,31,3667299,3667277,1.6,0,minus,61.29054838709678,70.96774193548387,"CACCGCGACGACGGCCTCACCAGCGGCGTCC                              
+-|--||--|||-|-||||||||-|-||||||------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_VKPK01000003.1,75.0,3,30,22347,22320,4.9,0,minus,67.74193548387096,70.96774193548387,"ATTTCCCCCGTTGACCTTACTAACATCTTCT                              
+|-||-||-||-||||||-||-||||-|-||-------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_VKPK01000003.1,80.0,1,25,159025,159001,1.6,0,minus,64.51612903225806,67.74193548387096,"AATTGTGACGAGGACCTCATCAACAACTATT                              
+|||||---|||-|||||||-|||||-|----------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_VKPK01000005.1,80.0,5,29,481020,480996,1.6,0,minus,64.51612903225806,67.74193548387096,"GTTGGCCTCGCTGACCTCACTGACCACGTTG                              
+--|-||||||-|||||||||--||--|||--------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_KN046818.1,76.923,1,26,4967388,4967413,4.9,0,plus,64.51606451612903,67.74193548387096,"AATAGGCCCGATGGCCTGACCAGCAGACGGC                              
+|||-|-|-|||||-|||-||||-|||----|------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+CP015117.1,79.167,8,31,3418195,3418218,4.9,0,plus,61.2905806451613,67.74193548387096,"AGCCCCGTCTATGGCCTTATCAACAGCGACC                              
+|----|-||-|||-|||-|-||||||||-||------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+CP015117.1,79.167,6,29,2198074,2198051,4.9,0,minus,61.2905806451613,67.74193548387096,"CAATTCCTCGAAGACCTCGTCAACGTCGTTG                              
+-|-|-||||||-||||||--||||--|||--------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_VKPK01000001.1,88.889,7,24,41131,41148,4.9,0,plus,51.61296774193548,64.51612903225806,"AGTAAACTCGATGACGTCACCTACGTCACTC                              
+|-|---|||||||||-|||||-||--|---|------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+CP015117.1,88.889,13,30,4216715,4216732,4.9,0,plus,51.61296774193548,64.51612903225806,"AGCTCCTACAGCGACCTGAACAACAGCGTCT                              
+|--|-|--|---|||||-|-||||||||||-------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_KN046820.1,85.0,12,31,72242,72223,4.9,0,minus,54.83870967741935,64.51612903225806,"CTTTAACGACTTGACCTCCCCAATAGAGTCC                              
+--||--|----|||||||-||||-||-||||------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+CP015117.1,81.818,7,28,6404783,6404762,4.9,0,minus,58.0643870967742,64.51612903225806,"TTACGGCTCCTTGACCTCGCCGACAGCGCCT                              
+----|-|||--|||||||-||-||||||-|-------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_KN046818.1,85.0,5,24,2046669,2046650,4.9,0,minus,54.83870967741935,64.51612903225806,"CGGCGCCGCGACGACCTCACCGACCGGCTCT                              
+----|||-|||-|||||||||-||-|--||-------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+CP015117.1,79.167,7,30,4784206,4784229,4.9,0,plus,61.2905806451613,64.51612903225806,"GAGCCGCTCGACGACCACACCGACGCCGTCT                              
+-|----|||||-||||-||||-||--||||-------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_KN046818.1,79.167,5,28,4192964,4192987,4.9,0,plus,61.2905806451613,64.51612903225806,"TACAGCCGCTATGACATCACCAGCGGCGGTT                              
+-|--|||-|-|||||-||||||-|-|||---------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+CP015117.1,80.0,7,31,972565,972541,1.6,0,minus,64.51612903225806,64.51612903225806,"CTCGCGCTCGTTGACCTCACCCGCTGCGACC                              
+------||||-||||||||||--|-|||-||------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_KN046818.1,76.923,6,31,1730697,1730722,4.9,0,plus,64.51606451612903,64.51612903225806,"TTGACCCGCGGCGACCGCACCATCACCGTCC                              
+-----||-||--||||-|||||-||-|||||------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+CP015117.1,79.167,8,31,6557415,6557392,4.9,0,minus,61.2905806451613,64.51612903225806,"GTTCTGGTCGTTGACCGCTCCCACAACGTCC                              
+--|----|||-|||||-|-||-|||-|||||------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+CP015117.1,100.0,5,18,934238,934251,4.9,0,plus,45.16129032258064,64.51612903225806,"AACCGCCTCGATGACCTCTTGCCGCGCCGCC                              
+||--||||||||||||||-------||--||------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_VKPK01000012.1,85.0,11,30,267642,267623,4.9,0,minus,54.83870967741935,61.29032258064516,"ATGACGTTTTATGACGTCTCCAACACCGTCA                              
+|------|--|||||-||-||||||-||||-------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_KN046818.1,81.818,10,31,3010666,3010687,4.9,0,plus,58.0643870967742,61.29032258064516,"ATGGCTACTGATAACCACCCGAACAGCGTCC                              
+|--------|||-|||-|-|-||||||||||------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+CP015117.1,81.818,7,28,4465266,4465287,4.9,0,plus,58.0643870967742,61.29032258064516,"GCTCCGCTCGGCGACCTCAGCAAGAGCGCGA                              
+--|---||||--|||||||-|||-||||---------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_VKPK01000002.1,88.889,14,31,274122,274139,4.9,0,plus,51.61296774193548,61.29032258064516,"ACTACATGCCCCAACCTCGCCAACAACGTCC                              
+|-|-----|----|||||-||||||-|||||------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_KN046818.1,88.889,14,31,1993562,1993579,4.9,0,plus,51.61296774193548,61.29032258064516,"GCGCTCCACCCCTACCTGACCTACAGCGTCC                              
+-----||-|----||||-|||-|||||||||------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_VKPK01000007.1,85.0,12,31,4884,4865,4.9,0,minus,54.83870967741935,61.29032258064516,"TTGTTATATGTTGTCCTCACCAACATTGTCC                              
+---|-----|-||-|||||||||||--||||------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+CP015117.1,88.889,14,31,173043,173026,4.9,0,minus,51.61296774193548,61.29032258064516,"TTGGCTCGCCACTACCGCACCAACAGCGCCC                              
+------|-|-|--|||-|||||||||||-||------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+CP015117.1,89.474,13,31,4387773,4387755,1.6,0,minus,54.838903225806455,61.29032258064516,"GGACGGTTGTCCGACCTCTCCAACAGCGCCC                              
+----|--|----||||||-|||||||||-||------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_KN046818.1,88.889,13,30,3666706,3666689,4.9,0,minus,51.61296774193548,61.29032258064516,"GAGTCGCGGCGCGACCTCACCGACCGCGTCT                              
+-|-|--|-----|||||||||-||-|||||-------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+CP015117.1,85.0,5,24,6203387,6203406,4.9,0,plus,54.83870967741935,61.29032258064516,"GTACGCCGCGATGACCTCCCCGACCTACTCA                              
+----|||-||||||||||-||-||----||-------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_KN046818.1,79.167,5,28,1933402,1933425,4.9,0,plus,61.2905806451613,61.29032258064516,"TCGGGCCGCGATGGCCGCTCCAATAGCGGAA                              
+----|||-|||||-||-|-||||-||||---------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_KN046818.1,88.889,6,23,5223535,5223552,4.9,0,plus,51.61296774193548,58.06451612903226,"CTATACCTCGACGACCTCAGCAAGCTTCGCA                              
+---|-||||||-|||||||-|||------|-------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+CP015117.1,88.889,9,26,1495692,1495675,4.9,0,minus,51.61296774193548,58.06451612903226,"TCCAACGGCGACGACATCACCAACAGGTCCG                              
+-----|--|||-|||-||||||||||---|-------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_KN046818.1,88.889,4,21,1493391,1493408,4.9,0,plus,51.61296774193548,58.06451612903226,"ATGTGGCTCGATTACCTCACCCGCCTGCCGG                              
+|--||-||||||-||||||||--|-------------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+CP015117.1,93.75,6,21,3438117,3438102,4.9,0,minus,48.38709677419355,58.06451612903226,"GCGGACCTCGACGACCTCACCCGGCTCGCGC                              
+-----||||||-|||||||||-----||--|------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_VKPK01000010.1,100.0,11,24,206644,206657,4.9,0,plus,45.16129032258064,58.06451612903226,"TCTCTTAATAATGACCTCACCAACGACGGCG                              
+--|-------||||||||||||||--||-|-------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+NZ_VKPK01000266.1,88.889,6,23,49,32,4.9,0,minus,51.61296774193548,54.83870967741935,"CTTGACCTCGATGACTTCAACAAGCCACCGG                              
+--|--||||||||||-|||-|||--------------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,
+CP015117.1,88.889,9,26,5907331,5907314,4.9,0,minus,51.61296774193548,54.83870967741935,"CTGGTTAACGTTGACCTCACCGACAGGCTAT                              
+--------||-||||||||||-||||--|--------------------------------
+TTAACGGAGCTACTGGAGTGGTTGTCGCAGG                              ",False,

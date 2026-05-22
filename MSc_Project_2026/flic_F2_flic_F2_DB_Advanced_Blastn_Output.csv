@@ -1,0 +1,22 @@
+Background_SeqID,Percentage Identity,qStart,qEnd,BackSeq_Start,BackSeq_End,Evalue,Number Of Gaps,Strand,Cross Reactivity Score,Advanced Cross Reactivity Percentage,Advanced Cross Reactivity Percentage String,Cross Reactivity Hard Fail,Cross Reactivity Hard Fail String
+CP015117.1,74.194,1,31,6614742,6614712,2.0,0,minus,69.69739393939395,72.72727272727273,"ACGTACATCTAGCTGCGGACCGTTGCGACCAGC                                
+||||-|-|--|-||||-||--||||||||||-|--------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_KN046818.1,75.862,3,31,4030787,4030815,2.0,0,plus,66.66660606060604,69.6969696969697,"CTGTGCGTGCTACTGCTAATCGTGGCGACCACC                                
+--||-|||---||||||-||-||-|||||||-|--------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+CP015117.1,82.609,10,32,2374779,2374801,2.0,0,plus,57.5759696969697,63.63636363636363,"CGGTTGCGGGAGCGGGTGCTTGTTGCGACCATA                                
+--||-----||-|-|-||-|||||||||||||---------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_VKPK01000008.1,76.923,3,28,127250,127275,6.1,0,plus,60.606,60.60606060606061,"GTGTCCGTTATAAGGACGATTGTTGCGATATAA                                
+--|||||||--|--|--|||||||||||-------------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_VKPK01000015.1,79.167,1,24,40110,40133,6.1,0,plus,57.57600000000001,60.60606060606061,"ACGTTCATTGCACTGCTAATTATTCATATATAG                                
+||||-|-|||-||||||-|||-||---|-------------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_VKPK01000026.1,100.0,18,31,28677,28664,6.1,0,minus,42.42424242424242,54.54545454545454,"GCTTTAGAATCTACGTCGATTGTTGCGACCACG                                
+-|-|--|-------|--||||||||||||||----------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,
+NZ_KN046818.1,94.118,14,30,4100284,4100300,2.0,0,plus,48.4850303030303,51.515151515151516,"TACTTGTACCGCGTGCTGCTTGTTGCGACCGAA                                
+---|---------|||||-|||||||||||-----------------------------------
+TGCAGGCAACTTGACGACTAACAACGCTGGTAG                                ",False,

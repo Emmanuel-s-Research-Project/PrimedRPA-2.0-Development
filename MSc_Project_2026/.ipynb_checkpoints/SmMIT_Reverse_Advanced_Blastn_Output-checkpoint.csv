@@ -1,0 +1,269 @@
+Background_SeqID,Percentage Identity,qStart,qEnd,BackSeq_Start,BackSeq_End,Evalue,Number Of Gaps,Strand,Cross Reactivity Score,Advanced Cross Reactivity Percentage,Advanced Cross Reactivity Percentage String,Cross Reactivity Hard Fail,Cross Reactivity Hard Fail String,Processing Note
+gb|JBEUDF010040689.1|,83.333,2,31,685,656,0.064,0,minus,75.75727272727273,75.75757575757575,"TTTGGGTTGTATAAGATAATAGAAAGATGGTTT                                
+-|||||-|-|-||-||||||-||||||||||----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010017999.1|,80.0,1,30,1399,1370,0.6,0,minus,72.72727272727273,75.75757575757575,"ATTTGGATATTAAGGGTAAAGACAAGATGGATG                                
+|||-|||||||-|||-|||-|--|||||||--|--------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010078244.1|,77.419,1,31,114,144,1.8,0,plus,72.72693939393939,75.75757575757575,"ATTAGGATATTATCAATAAAGGAAAGTTGGTGG                                
+|||-|||||||----||||-||||||-||||-|--------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010013223.1|,84.0,7,31,1845,1821,1.8,0,minus,63.63636363636363,75.75757575757575,"AATGTCATATTTCGTATAATGGAAAAAAGGTTG                                
+|-||--||||||-|-||||||||||-|-|||-|--------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010033643.1|,82.759,1,29,5760,5788,0.2,0,plus,72.72760606060606,72.72727272727273,"ATTAGTATATTTAGCATAATTGAAAAATGAATA                                
+|||-|-||||||||-|||||-||||-|||------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010010202.1|,77.419,1,31,99,129,1.8,0,plus,72.72693939393939,72.72727272727273,"ATTCGGAGATTTAGGATCATTAAAAGGTAGTAT                                
+|||-|||-|||||||||-||--||||-|-||----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010036685.1|,78.571,4,31,1812,1785,5.6,0,minus,66.66630303030303,72.72727272727273,"TTGGGGATTTTGAATATAATGGAAACGTGGTCG                                
+-|-|||||-||-|--||||||||||--||||-|--------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010031351.1|,81.481,1,27,2192,2218,1.8,0,plus,66.66627272727273,72.72727272727273,"ATCGGCATATTTAGTCTTATGGAAAGAAACTAG                                
+||-||-||||||||--|-|||||||||---|-|--------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010026719.1|,81.481,5,31,11780,11806,1.8,0,plus,66.66627272727273,72.72727272727273,"CATAGGTTATTTACGATGATAGAAAGATAGTAG                                
+--|-||-||||||-|||-||-|||||||-||-|--------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010064950.1|,78.571,1,28,4538,4511,5.6,0,minus,66.66630303030303,69.6969696969697,"ATTGTAATATTGAGGATAATTCAGAGATCATGA                                
+||||--|||||-||||||||--|-||||--|----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010017496.1|,78.571,3,30,3760,3733,5.6,0,minus,66.66630303030303,69.6969696969697,"CATGTGATATTTGGGTTAGTAGAAAGCTGGGTG                                
+--||-|||||||-||-||-|-|||||-|||--|--------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010054224.1|,84.0,7,31,14833,14857,1.8,0,plus,63.63636363636363,69.6969696969697,"ATATATATATTTAGGATAAGGCAAATATAGTTA                                
+||----|||||||||||||-|-|||-||-||----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010075504.1|,80.769,1,26,5198,5223,5.6,0,plus,63.636181818181825,69.6969696969697,"ATTAAGATAGTTAGGAAAATAGAAAGTAAGTGA                                
+|||--||||-||||||-|||-|||||---||----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010073004.1|,80.769,2,27,297,272,5.6,0,minus,63.636181818181825,69.6969696969697,"TTTGTGATAGCTAAGATAATAGAAAGAACGTTA                                
+-|||-||||--||-||||||-||||||--||----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010072423.1|,94.444,1,18,8595,8578,5.6,0,minus,51.514909090909086,69.6969696969697,"ATTGGGACATTTAGGATATAATAAAAATTATAA                                
+|||||||-||||||||||----|||-||--|----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010031379.1|,84.615,3,28,483,508,0.6,0,plus,66.66636363636364,66.66666666666666,"TCTGGGATATTTAGCATTGCGGAAAGATCACGA                                
+--||||||||||||-||---||||||||-------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010025117.1|,78.571,2,29,1310,1337,5.6,0,plus,66.66630303030303,66.66666666666666,"TTTGATATATTTATCAAAATGAAAAGATGTAAT                                
+-|||--|||||||--|-||||-|||||||------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010061547.1|,78.571,2,29,650,623,5.6,0,minus,66.66630303030303,66.66666666666666,"TTTGGTGTTTTTAGTATAATAAAAAGATGTAAT                                
+-||||--|-|||||-|||||--|||||||------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010015195.1|,78.571,1,28,4097,4070,5.6,0,minus,66.66630303030303,66.66666666666666,"ATTGGACAATTTAGTATAATCGAAATATTTATC                                
+|||||---||||||-|||||-||||-||-------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010065617.1|,84.0,5,29,9101,9077,1.8,0,minus,63.63636363636363,66.66666666666666,"TTAAGGAGATTTTGGATAATAGTAAGATGTGGT                                
+-|--|||-||||-|||||||-|-||||||------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010007010.1|,87.5,6,29,4249,4272,0.6,0,plus,63.63636363636363,66.66666666666666,"TTGTTGATATTAAGGGTAAAGGAAAGATGACTT                                
+-|---||||||-|||-|||-|||||||||------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010012219.1|,84.0,7,31,2083,2059,1.8,0,minus,63.63636363636363,66.66666666666666,"TTACTTATATTTAGTCTAATGGAAAATTGGTAA                                
+-|----||||||||--|||||||||--||||----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010097783.1|,84.0,7,31,2586,2610,1.8,0,plus,63.63636363636363,66.66666666666666,"AAGTAAATATTTAGTATAATGTAAATATAGTAC                                
+|-----||||||||-||||||-|||-||-||----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010021251.1|,84.0,7,31,2839,2863,1.8,0,plus,63.63636363636363,66.66666666666666,"CAAGACATAATTACGGTAATGGATAGATGGTAA                                
+---|--|||-|||-|-|||||||-|||||||----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010048826.1|,80.769,1,26,3989,3964,5.6,0,minus,63.636181818181825,66.66666666666666,"ATTGTTATATTTAGGTTAATTGTAAGGGTGAAA                                
+||||--|||||||||-||||-|-|||---|-----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010037488.1|,80.769,5,30,151,176,5.6,0,plus,63.636181818181825,66.66666666666666,"GGAAGGGTATTCAGGGTAATCGAAAGTTGGATG                                
+----||-||||-|||-||||-|||||-|||--|--------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010035568.1|,80.769,5,30,151,176,5.6,0,plus,63.636181818181825,66.66666666666666,"GGAAGGGTATTCAGGGTAATCGAAAGTTGGATG                                
+----||-||||-|||-||||-|||||-|||--|--------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010031564.1|,80.769,4,29,177,152,5.6,0,minus,63.636181818181825,66.66666666666666,"CACGGGTTATATAGAATAATCGAAAGGTGTAAG                                
+---|||-|||-|||-|||||-|||||-||---|--------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010015325.1|,83.333,2,25,2723,2700,5.6,0,minus,60.60581818181818,66.66666666666666,"TTTGAGTTATTTAGTATAATGAAAACCTTTTAA                                
+-|||-|-|||||||-||||||-|||--|--|----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010091010.1|,83.333,7,30,9335,9312,5.6,0,minus,60.60581818181818,66.66666666666666,"AGTTAAATATTTAGTCTAATGGAATTATGGATT                                
+|-|---||||||||--||||||||--||||-----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010066381.1|,83.333,2,25,8714,8737,5.6,0,plus,60.60581818181818,66.66666666666666,"CTTAGGATATTTAGTATGCTGGAAAATTGTCAT                                
+-||-||||||||||-||--||||||--||------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010055711.1|,83.333,2,25,8038,8061,5.6,0,plus,60.60581818181818,66.66666666666666,"TTTGGGATGTTTAGGACAAAGCAAACTTTTTGT                                
+-|||||||-|||||||-||-|-|||--|--|----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010030561.1|,86.364,4,25,12485,12506,5.6,0,plus,57.57600000000001,66.66666666666666,"AAAGGGAGATTTAGGATAAAAGAAATTTTGGCA                                
+|--||||-|||||||||||--||||--|-|-----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010067147.1|,86.364,10,31,8590,8569,5.6,0,minus,57.57600000000001,66.66666666666666,"CCACGCCTTTTTACGTTAATGGAAAGATTGTGG                                
+----|--|-||||-|-||||||||||||-||-|--------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010025317.1|,95.0,6,25,1502,1521,0.6,0,plus,57.57575757575758,66.66666666666666,"AAAAAGATATTTAGGAGAATGGAAAAAATGAAA                                
+|----|||||||||||-||||||||-|--|-----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010022733.1|,90.476,8,28,2039,2019,1.8,0,minus,57.57563636363637,66.66666666666666,"CTGAATCTATTTAGGTTAACGGAAAGATTGAGG                                
+-|-----||||||||-|||-||||||||-|--|--------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010028163.1|,90.476,1,21,1983,1963,1.8,0,minus,57.57563636363637,66.66666666666666,"ATTGGGGTATTTATGATAATGAGGATTTTGGTA                                
+||||||-||||||-|||||||---|--|-|-----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010080300.1|,90.0,1,20,369,388,5.6,0,plus,54.54545454545454,66.66666666666666,"ATTTGGATATTGAGGATAATCTCAATTTAGAAT                                
+|||-|||||||-||||||||---||--|-|-----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010081410.1|,90.0,8,27,11687,11668,5.6,0,minus,54.54545454545454,66.66666666666666,"ATTTATTTATTTAGAATAATGTAAAGAATATCA                                
+|||----|||||||-||||||-|||||---|----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010023258.1|,90.0,10,29,4146,4127,5.6,0,minus,54.54545454545454,66.66666666666666,"TACGAGAGTTTTAGGGTAATGGAAAGCTGTTAA                                
+---|-||--||||||-||||||||||-||-|----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010032709.1|,100.0,10,25,13267,13282,5.6,0,plus,48.484848484848484,66.66666666666666,"CTTTCCAACTTTAGGATAATGGAAAATGGCTTG                                
+-||---|--||||||||||||||||---|-|-|--------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010017043.1|,84.0,7,31,3723,3699,1.8,0,minus,63.63636363636363,63.63636363636363,"TACTTAATATATAGGTTAATGTAAACATGGTAC                                
+------||||-||||-|||||-|||-|||||----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010083018.1|,80.769,6,31,8697,8722,5.6,0,plus,63.636181818181825,63.63636363636363,"TAAAAGATATTTATTAAAATGTAAAGATTGTAA                                
+-----||||||||--|-||||-||||||-||----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010094051.1|,80.769,1,26,8567,8592,5.6,0,plus,63.636181818181825,63.63636363636363,"ATTGTGAATTTTATGATAATGTAAAGTATTCCA                                
+||||-||--||||-|||||||-||||---------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010050395.1|,86.957,9,31,416,394,1.8,0,minus,60.60639393939393,63.63636363636363,"TCCTAGTGATTTAGGATATGGGAAAGTTGGTTT                                
+-----|--||||||||||--||||||-||||----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010014297.1|,83.333,8,31,3728,3751,5.6,0,plus,60.60581818181818,63.63636363636363,"CCGTACCTATGTAGTAAAATGGAAAGACGGTGG                                
+-------|||-|||-|-||||||||||-|||-|--------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010015166.1|,83.333,8,31,13825,13802,5.6,0,minus,60.60581818181818,63.63636363636363,"TATCCTGTATTTAGGGTATTTGATAGATGGTTT                                
+--|----||||||||-||-|-||-|||||||----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010021623.1|,83.333,2,25,747,770,5.6,0,plus,60.60581818181818,63.63636363636363,"CTTCGTATATTTAGGATGATTGAAATGTACGTA                                
+-||-|-|||||||||||-||-||||--|-------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010027703.1|,83.333,1,24,16388,16365,5.6,0,minus,60.60581818181818,63.63636363636363,"ATTGGAATATGTAGGGTAATGCAACCGTCTAAT                                
+|||||-||||-||||-|||||-||---|-------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010019201.1|,83.333,2,25,14925,14948,5.6,0,plus,60.60581818181818,63.63636363636363,"GTTGGTATATGTATGAAAATGGAAATTCTTTTT                                
+-||||-||||-||-||-||||||||-----|----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010014351.1|,83.333,2,25,3768,3791,5.6,0,plus,60.60581818181818,63.63636363636363,"TTTGGGATAGATAGATTAATGGAAACCACTTAT                                
+-||||||||--|||--|||||||||-----|----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010059277.1|,83.333,2,25,828,851,5.6,0,plus,60.60581818181818,63.63636363636363,"TTTGGGATTTTTTTGAAAATGGAAAAAGTAATC                                
+-|||||||-|||--||-||||||||-|--------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010059028.1|,83.333,4,27,7190,7167,5.6,0,minus,60.60581818181818,63.63636363636363,"CTAGGGATATTTTGTATTATAGAAAGAATCACT                                
+-|-|||||||||-|-||-||-||||||--------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010048533.1|,83.333,2,25,1381,1358,5.6,0,minus,60.60581818181818,63.63636363636363,"TTTGGGATATTTAAATTAATGGGAATAAAACTT                                
+-||||||||||||---||||||-||-|--------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010047429.1|,83.333,2,25,9127,9104,5.6,0,minus,60.60581818181818,63.63636363636363,"GTTGGGAGATTAAGTATAACGGAAAAAATAAAC                                
+-||||||-|||-||-||||-|||||-|--------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010096905.1|,86.364,10,31,2992,3013,5.6,0,plus,57.57600000000001,63.63636363636363,"CAAGTAGTGTTTAGGATGATGGAAATATAGTTA                                
+---|---|-||||||||-|||||||-||-||----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010012741.1|,86.364,8,29,1036,1015,5.6,0,minus,57.57600000000001,63.63636363636363,"TTGTCTTTATTTAGTTTAATGGAATGATGAAAG                                
+-|-----|||||||--||||||||-||||---|--------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010013161.1|,86.364,10,31,5739,5760,5.6,0,plus,57.57600000000001,63.63636363636363,"CTACAGCGTTTTAAGATAAAAGAAAGATGGTAT                                
+-|---|---||||-|||||--||||||||||----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010023450.1|,94.737,7,25,1924,1906,1.8,0,minus,54.545545454545454,63.63636363636363,"CCAGAAATATTTAGGATAATGGTAAATAATTAG                                
+---|--||||||||||||||||-||-----|-|--------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010052032.1|,94.737,2,20,11795,11777,1.8,0,minus,54.545545454545454,63.63636363636363,"CTTGAGATATTTAGGATAATATATAATACGGGA                                
+-|||-|||||||||||||||--|-|----|-----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010029715.1|,90.0,1,20,1393,1412,5.6,0,plus,54.54545454545454,63.63636363636363,"ATTGGTATATTTGGGATAATCCGAAAAGTTAAA                                
+|||||-||||||-|||||||---||-|--------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010047343.1|,90.0,2,21,767,786,5.6,0,plus,54.54545454545454,63.63636363636363,"CTTGGAATATTTGGGATAATGAATTTTTTGGTC                                
+-||||-||||||-||||||||-|----|-|-----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010031801.1|,83.333,5,28,1678,1655,5.6,0,minus,60.60581818181818,60.60606060606061,"TAATGGATAGTTAAGATAAGGAAAAGATCAGTT                                
+----|||||-|||-|||||-|-||||||-------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010021195.1|,86.364,7,28,28408,28429,5.6,0,plus,57.57600000000001,60.60606060606061,"TTATTAATGTTTAAGATAATGTAAAGATAACAA                                
+-|----||-||||-|||||||-||||||-------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010103857.1|,86.364,7,28,5047,5068,5.6,0,plus,57.57600000000001,60.60606060606061,"AAATATATCTTTAGGATAAAGTAAAGATTAAAT                                
+|-----||-||||||||||-|-||||||-------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010018772.1|,86.364,7,28,7503,7482,5.6,0,minus,57.57600000000001,60.60606060606061,"CATTTTATATTTAACATAATAGAAAGATTACAA                                
+--|---|||||||--|||||-|||||||-------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010024626.1|,86.364,7,28,3788,3809,5.6,0,plus,57.57600000000001,60.60606060606061,"TAAGTAATATTTATGATGATGGAAAAATATAAA                                
+---|--|||||||-|||-|||||||-||-------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010043466.1|,86.364,5,26,499,478,5.6,0,minus,57.57600000000001,60.60606060606061,"GACTGGATTTTTAGGATAAAGTAAAGGAGAGCA                                
+----||||-||||||||||-|-||||--|------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010026797.1|,86.364,6,27,37,16,5.6,0,minus,57.57600000000001,60.60606060606061,"AAGTAGACATTTAGGTTAAGGGAAAGAACAAAA                                
+|----||-|||||||-|||-|||||||--------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010013449.1|,94.737,6,24,9036,9018,1.8,0,minus,54.545545454545454,60.60606060606061,"TCGGTGATATTTAGGATAACGGAATTGTAAGTA                                
+---|-||||||||||||||-||||---|-------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010019083.1|,90.0,8,27,998,1017,5.6,0,plus,54.54545454545454,60.60606060606061,"AAATGATTATTTAGGACAATTGAAAGACTTATT                                
+|---|--|||||||||-|||-||||||--------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010011662.1|,90.0,1,20,3705,3686,5.6,0,minus,54.54545454545454,60.60606060606061,"ATTGGGAAATTTAGTATAATATGTATGTACCTT                                
+|||||||-||||||-|||||----|--|-------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010043580.1|,94.444,8,25,9402,9419,5.6,0,plus,51.514909090909086,60.60606060606061,"AATAACTTATTTAGGATAATAGAAAAGTTTACA                                
+|-|----|||||||||||||-||||--|-------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010054286.1|,94.444,12,29,397,414,5.6,0,plus,51.514909090909086,60.60606060606061,"AATAATAATAATAGGATAAAGGAAAGATGACAC                                
+|-|---|----||||||||-|||||||||------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010070990.1|,94.444,5,22,2631,2614,5.6,0,minus,51.514909090909086,60.60606060606061,"TTGTGGATATTTAAGATAATGGTGTCAGTCATG                                
+-|--|||||||||-||||||||----|-----|--------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010090067.1|,94.444,8,25,11306,11289,5.6,0,minus,51.514909090909086,60.60606060606061,"CCAGTAGTATTTAGGATAATGGGAATTTGAACT                                
+---|---|||||||||||||||-||--||------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010050679.1|,94.444,8,25,12703,12686,5.6,0,minus,51.514909090909086,60.60606060606061,"AGTTTATTATTTGGGATAATGGAAACAATAAAA                                
+|-|----|||||-||||||||||||-|--------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010035881.1|,94.444,2,19,12691,12674,5.6,0,minus,51.514909090909086,60.60606060606061,"GTTGTGATATTTAGGATAAACCAAGACCATTAA                                
+-|||-||||||||||||||---||------|----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010003157.1|,86.364,8,29,480,501,5.6,0,plus,57.57600000000001,57.57575757575758,"CGAATACTATTTACGATAATGTTAAGATGCCTA                                
+-------||||||-|||||||--||||||------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010020246.1|,86.364,8,29,405,384,5.6,0,minus,57.57600000000001,57.57575757575758,"TCAATAGTATTTAGGATAATAAAAAGTTGCAAT                                
+-------|||||||||||||--||||-||------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010030632.1|,90.0,8,27,909,890,5.6,0,minus,54.54545454545454,57.57575757575758,"CTCCAACTATTTAGGTTAATAGAAAGACCTAGA                                
+-|-----||||||||-||||-||||||--------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010070646.1|,90.0,9,28,7697,7678,5.6,0,minus,54.54545454545454,57.57575757575758,"AAAATAGAATTTAAGATAATGTAAAGATTTAAA                                
+|-------|||||-|||||||-||||||-------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010048331.1|,94.444,8,25,113,130,5.6,0,plus,51.514909090909086,57.57575757575758,"CTATTTTTATTTAGGATAATAGAAAATCCTATG                                
+-|-----|||||||||||||-||||-------|--------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010062371.1|,94.444,10,27,83,100,5.6,0,plus,51.514909090909086,57.57575757575758,"GTTATACATTTTAGGATAAAGGAAAGACTAAAT                                
+-||------||||||||||-|||||||--------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010085973.1|,94.444,7,24,7583,7566,5.6,0,minus,51.514909090909086,57.57575757575758,"TAATAAATATTTAGGGTAATGGAATGTAACTGA                                
+------|||||||||-||||||||-|----|----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010088559.1|,94.444,7,24,497,480,5.6,0,minus,51.514909090909086,57.57575757575758,"TGCCTTATATTTAAGATAATGGAATGTCAATAT                                
+------|||||||-||||||||||-|----|----------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010089980.1|,94.444,8,25,561,578,5.6,0,plus,51.514909090909086,57.57575757575758,"CTATTTTTATTTAGGATTATGGAAAATCCTATG                                
+-|-----||||||||||-|||||||-------|--------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010022590.1|,100.0,13,28,10082,10067,5.6,0,minus,48.484848484848484,57.57575757575758,"TTAGAAAAGAGAAGGATAATGGAAAGATCTAGT                                
+-|-|--|-----||||||||||||||||-------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010011708.1|,100.0,11,26,4029,4044,5.6,0,plus,48.484848484848484,54.54545454545454,"TGTTTTTAACTTAGGATAATGGAAAGTCCAATA                                
+--|-----|-||||||||||||||||---------------------------------------
+TAACCCTATAAATCCTATTACCTTTCTACCASC                                ",False,,
+gb|JBEUDF010092130.1|,90.0,6,25,638,657,5.6,0,plus,54.54545454545454,,,False,,Skipped advanced check due to length mismatch (26 vs 33)

@@ -1,0 +1,73 @@
+Background_SeqID,Percentage Identity,qStart,qEnd,BackSeq_Start,BackSeq_End,Evalue,Number Of Gaps,Strand,Cross Reactivity Score,Advanced Cross Reactivity Percentage,Advanced Cross Reactivity Percentage String,Cross Reactivity Hard Fail,Cross Reactivity Hard Fail String
+gb|GU734771.1|,92.0,2,26,55053,55077,3.39e-05,0,plus,82.14285714285714,85.71428571428571,"CAGAGGTCCAACAACGCGTGCATGAACC                           
+-||||||-||||||-|||||||||||-|---------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,76.19,1,21,65456,65436,2.0,0,minus,57.1425,64.28571428571429,"GAGCGGTAGAACAGCGGGTGCCGGCAGT                           
+|||-||||-||||--|-||||--|-|-----------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,91.667,16,27,90677,90666,6.0,0,minus,39.28585714285715,64.28571428571429,"GCTAGGCGCGACTTAGCGTGCATCAAAA                           
+|--|||--|-||---||||||||-|||----------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,76.19,5,25,55395,55415,2.0,0,plus,57.1425,60.71428571428571,"AGGCGGAACTACAGGGCGTCCACGAGCG                           
+--|-||-||-|||-|||||-||-||------------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,83.333,9,26,143891,143908,0.67,0,plus,53.571214285714284,60.71428571428571,"GCCATACCCAACAAGGGGTGGGTGAACG                           
+|--|----||||||||-|||--||||-----------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,72.727,5,26,79862,79841,6.0,0,minus,57.14264285714287,60.71428571428571,"GTATGGAAAAACTGGGCGTGCCGGAAGG                           
+|---||-|-|||--|||||||--|||-----------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,72.727,1,22,35418,35439,6.0,0,plus,57.14264285714287,57.14285714285714,"GAGGGCAACATCATGTCGTGCAACTCCA                           
+|||-|--|||-||-|-||||||---------------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,86.667,10,24,108698,108684,2.0,0,minus,46.42875000000001,57.14285714285714,"CGGGCGCGGAACCGGGCGTGCATGGTGC                           
+--|--|---|||--||||||||||---|---------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,81.25,7,22,133282,133267,6.0,0,minus,46.42857142857143,57.14285714285714,"AGGGCATACCACAACGCGTCCACGTACG                           
+--|---|||-||||-||||-||-|-|-----------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,92.308,12,24,37000,37012,2.0,0,plus,42.85728571428572,57.14285714285714,"CGGTGCTGGCGCAAGGCGTCCATGTGCC                           
+--|-|-|----||||||||-||||---|---------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,81.25,6,21,93871,93886,6.0,0,plus,46.42857142857143,57.14285714285714,"TGGGAGTTCAAGAAGGAGTGCTGGGGGC                           
+--|--||-|||-||||-||||--|---|---------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,81.25,2,17,100164,100149,6.0,0,minus,46.42857142857143,53.57142857142857,"CAGAGGCACGACATGGCCACCCGCAGGA                           
+-|||||-||-|||-|||---|---|------------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,85.714,11,24,27753,27740,6.0,0,minus,42.857,53.57142857142857,"GCTGTCTATCACAAGGGGCGCATGCTGT                           
+|-----||--||||||-|-|||||-------------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,85.714,2,15,61963,61976,6.0,0,plus,42.857,53.57142857142857,"CAGAGGTACAGGAAGACAGTTAGCCAGG                           
+-|||||||||--|||-|----|---|-----------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,100.0,5,15,139301,139291,2.0,0,minus,39.285714285714285,53.57142857142857,"TCCGGGTACAACAAGCCCCACCGGCCCC                           
+----|||||||||||-|---|--|---|---------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,91.667,1,12,57304,57293,6.0,0,minus,39.28585714285715,53.57142857142857,"GAGAGGCACAACCTGGTACGCGACCGGG                           
+||||||-|||||--||---||----------------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,91.667,17,28,43256,43245,6.0,0,minus,39.28585714285715,53.57142857142857,"TGCAGCGAAGGGTGGCCGTGCAGGAAAC                           
+---||--|------|-||||||-|||||---------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,91.667,7,18,15168,15179,6.0,0,plus,39.28585714285715,50.0,"CCATGCTACGACAAGGCGCTCTAAGAGG                           
+----|-|||-||||||||--|----|-----------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,100.0,8,17,63697,63688,6.0,0,minus,35.714285714285715,50.0,"CGATCGCACAACAAGGCCGGGCCAAACT                           
+-----|-||||||||||--|----||-----------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,100.0,15,24,54313,54322,6.0,0,plus,35.714285714285715,50.0,"AGAGCCTCCACAAGGGCGTGCATGTCGA                           
+------|-||--|-||||||||||-------------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,85.714,3,16,87880,87867,6.0,0,minus,42.857,50.0,"CTGAGGTACATCACGGGCGGTTTCGCGA                           
+--||||||||-||-||---|--|--------------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,85.714,15,28,79801,79814,6.0,0,plus,42.857,46.42857142857143,"ACCTATGTACAGGGGGCGGGCGTGAAAC                           
+----------|---||||-||-||||||---------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,100.0,8,17,110482,110473,6.0,0,minus,35.714285714285715,42.857142857142854,"CCACAGGACAACAAGGCACCGCCGGTCA                           
+-----|-||||||||||------|-------------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,
+gb|GU734771.1|,85.714,5,18,144315,144302,6.0,0,minus,42.857,42.857142857142854,"CCCCGGTACAACCCGGCGGTGCGCGCCG                           
+----||||||||--||||-------------------------------------
+CTCTCCATGTTGTTCCGCACGTACTTTG                           ",False,

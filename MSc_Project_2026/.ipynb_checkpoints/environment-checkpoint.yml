@@ -1,0 +1,20 @@
+name: env
+
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+
+dependencies:
+  - python=3.11
+  - blast
+  - biopython
+  - pandas
+  - numpy
+  - jupyterlab
+  - ipykernel
+  - matplotlib
+  - seaborn
+  - scipy
+  - scikit-learn
+  - tqdm
